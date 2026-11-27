@@ -1,13 +1,16 @@
-### Hi there, I'm Dimas 👋
+# Hello there, Agbro is here
 
-LARPing my way to ML Ops!! 
-AI / Computer Vision Engineer building production-ready machine learning systems.
+## LARPing my way to ML Ops!! 
+
+## AI / Computer Vision Engineer interested in building unique never seen before projects!
 
 🔭 Developing Computer Vision solutions deployed across 50+ operational sites  
 ⚙️ Experienced in real-time inference systems using PyTorch, OpenCV, and YOLO  
 🧠 Interested in ML Systems, AI Infrastructure, and scalable model deployment  
 📦 Exploring MLOps workflows with Docker for reliable AI distribution  
 🛠 Passionate about system reliability, clean architecture, and engineering AI beyond notebooks
+
+Having fun is my principle
 
 ## Connect with me
 <a href="https://www.linkedin.com/in/nicholas-dimas-p-p-5625221b7/">
