@@ -1,5 +1,6 @@
 ### Hi there, I'm Dimas 👋
 
+LARPing my way to ML Ops!! 
 AI / Computer Vision Engineer building production-ready machine learning systems.
 
 🔭 Developing Computer Vision solutions deployed across 50+ operational sites  
